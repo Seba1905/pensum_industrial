@@ -109,7 +109,7 @@ export default function MatricularPanel({ user }: { user: User }) {
 
   async function desmatricular(materiaId: string) {
     if (!confirm('¿Desmatricular esta materia?')) return
-    setSaving(materiaId)
+    setSaving(true);
     await supabase.from('matriculas')
       .delete()
       .eq('estudiante_id', user.id)
