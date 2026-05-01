@@ -115,8 +115,8 @@ export default function MatricularPanel({ user }: { user: User }) {
       .eq('estudiante_id', user.id)
       .eq('materia_id', materiaId)
       .eq('semestre', semActual)
-    fetchData()
-    setSaving(null)
+    fetchData() 
+    setSaving(false)
   }
 
   // Materias activas este semestre
